@@ -58,7 +58,7 @@ function contatoWhatsApp() {
     const infoEspetinhos = espetinhos ? '\nNúmero de espetinhos: ' + espetinhos : '';
     const infoLocal = local ? '\nLocal do evento: ' + local : '';
     const mensagem = encodeURIComponent(base + infoItens + infoTipo + infoPessoas + infoGaconetes + infoEspetinhos + infoLocal + '\nPor favor, confirme disponibilidade e detalhes.');
-    const numero = '55869994038114';
+    const numero = '5586994038114';
     const url = 'https://wa.me/' + numero + '?text=' + mensagem;
     window.open(url, '_blank');
 }
